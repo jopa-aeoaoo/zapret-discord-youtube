@@ -58,3 +58,5 @@ localizeapi.com
 klipy.com
 live-video.net
 googlevideo.com
+compute-1.amazonaws.com
+cloudfront.net
